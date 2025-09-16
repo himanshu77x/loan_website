@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% block content %}
+{% load static %}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Loan Information</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+  <div class="container my-5">
+    <h1 class="text-center mb-4">Personal Loan Information</h1>
+    <div class="card shadow-sm">
+      <div class="card-header bg-primary text-white">
+        <h3 class="mb-0">What is a Personal Loan?</h3>
+      </div>
+      <div class="card-body">
+        <p>A personal loan is an unsecured loan that you can use for various purposes, such as consolidating debt, funding a large purchase, or covering unexpected expenses. It typically has a fixed interest rate and a set repayment term.</p>
+      </div>
+    </div>
+
+    <div class="row mt-4">
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-header bg-success text-white">
+            <h4 class="mb-0">Key Features</h4>
+          </div>
+          <div class="card-body">
+            <ul>
+              <li>Loan amounts: $1,000 - $50,000</li>
+              <li>Fixed interest rates</li>
+              <li>Repayment terms: 12 to 60 months</li>
+              <li>No collateral required</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card shadow-sm">
+          <div class="card-header bg-warning text-white">
+            <h4 class="mb-0">Eligibility Criteria</h4>
+          </div>
+          <div class="card-body">
+            <ul>
+              <li>Minimum age: 18 years</li>
+              <li>Stable source of income</li>
+              <li>Good credit history</li>
+              <li>Valid identification</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card shadow-sm mt-4">
+      <div class="card-header bg-info text-white">
+        <h4 class="mb-0">How to Apply</h4>
+      </div>
+      <div class="card-body">
+        <ol>
+          <li>Check your eligibility and loan amount.</li>
+          <li>Compare interest rates and terms from lenders.</li>
+          <li>Fill out the loan application form.</li>
+          <li>Submit required documents (ID, income proof, etc.).</li>
+          <li>Wait for approval and disbursement.</li>
+        </ol>
+      </div>
+    </div>
+
+    <footer class="mt-5 text-center text-muted">
+      <p>&copy; 2024 Personal Loan Info. All rights reserved.</p>
+    </footer>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+{% endblock %}
